@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796656597623,
+      "tag": "0000_secure_chat_attachments",
+      "breakpoints": true
+    }
+  ]
+}

@@ -16,6 +16,7 @@ export type Database = {
     Tables: {
       messages: {
         Row: {
+          attachments: NonNullable<Json>
           content: string
           created_at: string
           id: string
@@ -25,6 +26,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          attachments?: NonNullable<Json>
           content: string
           created_at?: string
           id?: string
@@ -33,6 +35,7 @@ export type Database = {
           user_id: string
         }
         Update: {
+          attachments?: NonNullable<Json>
           content?: string
           created_at?: string
           id?: string
